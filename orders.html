@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="refresh" content="0; url=apps-orders-all.html">
+    <title>Redirecting to apps-orders-all.html...</title>
+<link rel="stylesheet" href="./assets/tailwind.css">
+</head>
+<body>
+    <script>window.location.href = "apps-orders-all.html";</script>
+
+    <!-- MOBI Order Details Modal -->
+    <div class="modal fade" id="orderDetailModal" tabindex="-1" aria-labelledby="orderDetailModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header border-b pb-3">
+                    <div>
+                        <h5 class="modal-title mb-1" id="orderDetailModalLabel"><i class="ri-file-list-3-line text-[var(--dx-primary)] me-2"></i>Order Details: <span id="modalOrderId" class="text-[var(--dx-primary)] font-bold">#ORD1024</span></h5>
+                        <p class="text-[var(--dx-secondary-color)] text-[13px] mb-0">Date: <span id="modalOrderDate">Dec 19, 2025</span> • Channel: <span class="badge bg-[var(--dx-success-bg-subtle)] text-[var(--dx-success)]">Counter POS</span></p>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="mobi-grid flex flex-wrap [--dx-gutter-x:1rem] [--dx-gutter-y:1rem] mb-4">
+                        <div class="mobi-col-md-6 min-w-0 w-full min-[768px]:w-[50%] min-[768px]:flex-none">
+                            <div class="p-3 bg-[rgba(var(--dx-light-rgb),var(--dx-bg-opacity,1))] rounded">
+                                <h6 class="text-[14px] font-semibold text-[var(--dx-secondary-color)] mb-2">CUSTOMER DETAILS</h6>
+                                <p class="font-bold mb-1" id="modalCustomerName">Arun Sharma</p>
+                                <p class="text-[var(--dx-secondary-color)] text-[13px] mb-1"><i class="ri-phone-line me-1"></i>+91 98765 43210</p>
+                                <p class="text-[var(--dx-secondary-color)] text-[13px] mb-0"><i class="ri-map-pin-line me-1"></i>Sector 18, Noida, Uttar Pradesh</p>
+                            </div>
+                        </div>
+                        <div class="mobi-col-md-6 min-w-0 w-full min-[768px]:w-[50%] min-[768px]:flex-none">
+                            <div class="p-3 bg-[rgba(var(--dx-light-rgb),var(--dx-bg-opacity,1))] rounded">
+                                <h6 class="text-[14px] font-semibold text-[var(--dx-secondary-color)] mb-2">PAYMENT & STATUS</h6>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-[var(--dx-secondary-color)] text-[13px]">Payment Status:</span>
+                                    <span class="badge bg-[rgba(var(--dx-success-rgb),var(--dx-bg-opacity,1))]" id="modalPaymentStatus">Paid</span>
+                                </div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-[var(--dx-secondary-color)] text-[13px]">Payment Mode:</span>
+                                    <span class="font-medium" id="modalPaymentMode">UPI (PhonePe)</span>
+                                </div>
+                                <div class="flex justify-between mb-0">
+                                    <span class="text-[var(--dx-secondary-color)] text-[13px]">Lifecycle Status:</span>
+                                    <span class="badge bg-[rgba(var(--dx-primary-rgb),var(--dx-bg-opacity,1))]" id="modalOrderStatus">Completed</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h6 class="text-[15px] font-semibold mb-3">Itemized Products & Serial Numbers</h6>
+                    <div class="table-responsive border rounded mb-4">
+                        <table class="table table-sm align-middle mb-0">
+                            <thead class="bg-[rgba(var(--dx-light-rgb),var(--dx-bg-opacity,1))]">
+                                <tr>
+                                    <th>Item Details</th>
+                                    <th>IMEI / Serial</th>
+                                    <th class="text-center">Qty</th>
+                                    <th class="text-end">Price</th>
+                                </tr>
+                            </thead>
+                            <tbody id="modalItemsTable">
+                                <tr>
+                                    <td>
+                                        <p class="font-semibold mb-0" id="modalItemName">OnePlus 12R 5G (256GB - Cool Blue)</p>
+                                        <span class="text-[var(--dx-secondary-color)] text-[11px]">SKU: MOB-OP12R-256 • 1 Yr Brand Warranty</span>
+                                    </td>
+                                    <td><code class="text-[var(--dx-dark)] bg-[rgba(var(--dx-secondary-bg-rgb),var(--dx-bg-opacity,1))] px-2 py-1 rounded text-[11px]">864209051234567</code></td>
+                                    <td class="text-center">1</td>
+                                    <td class="text-end font-bold" id="modalItemPrice">₹39,999</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="flex justify-between items-center p-3 bg-[var(--dx-primary-bg-subtle)] rounded text-[var(--dx-primary)]">
+                        <span class="font-bold">Total Amount Received (incl. GST):</span>
+                        <h4 class="mb-0 font-bold" id="modalTotalAmount">₹39,999</h4>
+                    </div>
+                </div>
+                <div class="modal-footer border-t">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="apps-orders-invoices.html" class="btn btn-primary"><i class="ri-printer-line me-1"></i>Print GST Invoice</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+<script>
+// MOBI All Orders Interactive Search, Empty State & Modal Trigger
+document.addEventListener('DOMContentLoaded', function() {
+    const searchInput = document.getElementById('lostItemSearch');
+    const tableBody = document.querySelector('table tbody');
+    if (!tableBody) return;
+
+    // Attach click listeners to all rows to open details modal
+    function attachModalEvents() {
+        tableBody.querySelectorAll('tr').forEach(row => {
+            const orderLink = row.querySelector('td:nth-child(2) a');
+            const viewAction = row.querySelector('a.dropdown-item[href="#!"], .btn-icon, td:last-child a');
+            const orderId = orderLink ? orderLink.innerText.trim() : '#ORD1024';
+            const date = row.querySelector('td:nth-child(3)') ? row.querySelector('td:nth-child(3)').innerText.trim() : 'Dec 19, 2025';
+            const product = row.querySelector('td:nth-child(4) h6, td:nth-child(4) p, td:nth-child(4)') ? row.querySelector('td:nth-child(4)').innerText.trim() : 'Mobile Phone';
+            const customer = row.querySelector('td:nth-child(5)') ? row.querySelector('td:nth-child(5)').innerText.trim() : 'Arun Sharma';
+            const price = row.querySelector('td:nth-child(7)') ? row.querySelector('td:nth-child(7)').innerText.trim() : '₹39,999';
+            const paymentStatus = row.querySelector('td:nth-child(8)') ? row.querySelector('td:nth-child(8)').innerText.trim() : 'Paid';
+            const orderStatus = row.querySelector('td:nth-child(10)') ? row.querySelector('td:nth-child(10)').innerText.trim() : 'Completed';
+
+            function openModal(e) {
+                e.preventDefault();
+                document.getElementById('modalOrderId').textContent = orderId;
+                document.getElementById('modalOrderDate').textContent = date;
+                document.getElementById('modalCustomerName').textContent = customer;
+                document.getElementById('modalItemName').textContent = product;
+                document.getElementById('modalItemPrice').textContent = price;
+                document.getElementById('modalTotalAmount').textContent = price;
+                document.getElementById('modalPaymentStatus').textContent = paymentStatus;
+                document.getElementById('modalOrderStatus').textContent = orderStatus;
+
+                const modalEl = document.getElementById('orderDetailModal');
+                if (modalEl && typeof bootstrap !== 'undefined') {
+                    const bsModal = new bootstrap.Modal(modalEl);
+                    bsModal.show();
+                }
+            }
+
+            if (orderLink) {
+                orderLink.setAttribute('href', '#');
+                orderLink.addEventListener('click', openModal);
+            }
+            if (viewAction && viewAction.innerText.includes('View')) {
+                viewAction.setAttribute('href', '#');
+                viewAction.addEventListener('click', openModal);
+            }
+        });
+    }
+
+    attachModalEvents();
+
+    if (searchInput) {
+        // Create No-Orders row if not present
+        let noOrdersRow = document.getElementById('no-orders-row');
+        if (!noOrdersRow) {
+            noOrdersRow = document.createElement('tr');
+            noOrdersRow.id = 'no-orders-row';
+            noOrdersRow.className = 'hidden';
+            noOrdersRow.innerHTML = `
+                <td colspan="11" class="text-center py-10">
+                    <div class="avatar size-14 bg-[rgba(var(--dx-light-rgb),var(--dx-bg-opacity,1))] text-[var(--dx-secondary-color)] rounded-full mx-auto flex items-center justify-center mb-3">
+                        <i class="ri-inbox-line text-[28px] text-[var(--dx-primary)]"></i>
+                    </div>
+                    <h6 class="font-semibold">No orders found for "<span id="orders-search-query" class="text-[var(--dx-primary)]"></span>"</h6>
+                    <p class="text-[var(--dx-secondary-color)] text-[13px] mb-3">No matching order ID, customer, IMEI, or product found.</p>
+                    <button type="button" class="btn btn-outline-primary btn-sm px-4" id="clearOrdersSearchBtn">
+                        <i class="ri-close-line me-1"></i>Clear search
+                    </button>
+                </td>
+            `;
+            tableBody.appendChild(noOrdersRow);
+
+            document.getElementById('clearOrdersSearchBtn')?.addEventListener('click', function() {
+                searchInput.value = '';
+                filterOrders('');
+                searchInput.focus();
+            });
+        }
+
+        function filterOrders(query) {
+            const q = query.trim().toLowerCase();
+            const rows = tableBody.querySelectorAll('tr:not(#no-orders-row)');
+            let visibleCount = 0;
+
+            rows.forEach(row => {
+                const text = row.innerText.toLowerCase();
+                if (!q || text.includes(q)) {
+                    row.style.display = '';
+                    visibleCount++;
+                } else {
+                    row.style.display = 'none';
+                }
+            });
+
+            if (noOrdersRow) {
+                if (q && visibleCount === 0) {
+                    noOrdersRow.classList.remove('hidden');
+                    const qSpan = document.getElementById('orders-search-query');
+                    if (qSpan) qSpan.textContent = query;
+                } else {
+                    noOrdersRow.classList.add('hidden');
+                }
+            }
+        }
+
+        searchInput.addEventListener('input', function() {
+            filterOrders(this.value);
+        });
+
+        searchInput.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                this.value = '';
+                filterOrders('');
+            }
+        });
+    }
+});
+</script>
+    
+</body>
+</html>

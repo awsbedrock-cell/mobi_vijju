@@ -1,0 +1,11 @@
+/* Keep the first icon rail centered independently of the expanded submenu. */
+html[data-layout="two-column"] #main-sidebar .navbar-menu{padding-left:0!important;padding-right:0!important}
+html[data-layout="two-column"] #main-sidebar .navbar-nav-menu{width:4.3rem!important;padding-left:0!important;padding-right:0!important;margin-left:0!important;margin-right:0!important}
+html[data-layout="two-column"] #main-sidebar .navbar-nav-menu>.nav-item{width:4.3rem!important;margin-left:0!important;margin-right:0!important}
+html[data-layout="two-column"] #main-sidebar .navbar-nav-menu>.nav-item>a.nav-link{display:flex!important;justify-content:center!important;align-items:center!important;width:42px!important;max-width:42px!important;height:42px!important;padding:0!important;margin:0 auto 7px!important;left:auto!important;right:auto!important;transform:none!important;box-sizing:border-box}
+html[data-layout="two-column"] #main-sidebar .navbar-nav-menu>.nav-item>a.nav-link>.icons{display:flex!important;align-items:center!important;justify-content:center!important;margin:0!important;width:22px;height:22px;flex:0 0 22px}
+html[data-layout="two-column"] #main-sidebar .navbar-bottom-menu{position:fixed!important;left:0!important;right:auto!important;bottom:0;width:4.3rem!important;max-width:4.3rem!important;margin:0!important;padding:8px 0!important;box-sizing:border-box}
+html[data-layout="two-column"] #main-sidebar .navbar-bottom-menu>.nav-item{display:flex!important;justify-content:center!important;width:100%;margin:0!important;padding:0!important}
+html[data-layout="two-column"] #main-sidebar .navbar-bottom-menu>.nav-item>:is(a,button){display:flex!important;justify-content:center!important;align-items:center!important;width:42px!important;max-width:42px!important;height:42px!important;margin:0 auto!important;padding:0!important;flex-shrink:0;box-sizing:border-box}
+html[data-layout="two-column"] #main-sidebar .navbar-bottom-menu .icons{display:flex;align-items:center;justify-content:center;margin:0!important}
+html[data-layout="two-column"] #main-sidebar .navbar-bottom-menu img{display:block;max-width:34px;max-height:34px;margin:0 auto;object-fit:cover}

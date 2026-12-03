@@ -1,0 +1,11 @@
+
+/* Full navigation layout: reserve stable columns for icons, labels and arrows. */
+html:not([data-layout="two-column"]):not([data-layout="horizontal"]) #main-sidebar .navbar-menu{padding-left:12px!important;padding-right:12px!important}
+html:not([data-layout="two-column"]):not([data-layout="horizontal"]) #main-sidebar .navbar-nav-menu{padding:0!important;margin:0!important;width:100%}
+html:not([data-layout="two-column"]):not([data-layout="horizontal"]) #main-sidebar .navbar-nav-menu>.nav-item{margin:0 0 4px!important;width:100%}
+html:not([data-layout="two-column"]):not([data-layout="horizontal"]) #main-sidebar .navbar-nav-menu>.nav-item>.nav-link{display:flex!important;align-items:center!important;gap:10px!important;width:100%!important;max-width:none!important;min-height:42px;height:auto!important;padding:10px 12px!important;margin:0!important;box-sizing:border-box}
+html:not([data-layout="two-column"]):not([data-layout="horizontal"]) #main-sidebar .navbar-nav-menu>.nav-item>.nav-link>.icons{display:inline-flex!important;align-items:center;justify-content:center;width:18px!important;flex:0 0 18px!important;margin:0!important;font-size:17px}
+html:not([data-layout="two-column"]):not([data-layout="horizontal"]) #main-sidebar .navbar-nav-menu>.nav-item>.nav-link>.content{min-width:0;flex:1 1 auto;font-size:13px;line-height:20px;white-space:nowrap}
+html:not([data-layout="two-column"]):not([data-layout="horizontal"]) #main-sidebar .navbar-nav-menu>.nav-item>.nav-link>.menu-arrow{display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 14px!important;width:14px;margin-left:auto!important}
+html:not([data-layout="two-column"]):not([data-layout="horizontal"]) #main-sidebar .menu-arrow svg{width:14px;height:14px}
+html:not([data-layout="two-column"]):not([data-layout="horizontal"]) #main-sidebar .nav-menu-title{padding:18px 12px 8px!important;margin:0!important;font-size:10px!important;letter-spacing:.7px;line-height:16px}
