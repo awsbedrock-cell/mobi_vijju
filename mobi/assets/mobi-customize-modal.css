@@ -1,0 +1,36 @@
+
+#settingsModal .modal-dialog{width:calc(100% - 32px)!important;max-width:980px!important;margin:16px auto!important}
+#settingsModal .modal-content{max-height:calc(100dvh - 32px)!important;display:flex!important;flex-direction:column;overflow:hidden}
+#settingsModal .modal-header{padding:18px 24px!important;flex-shrink:0}
+#settingsModal .setting-modal{padding:24px!important;overflow-y:auto!important;min-height:0}
+#settingsModal .setting-modal h6{font-size:14px;line-height:1.5}
+#settingsModal .setting-modal .mobi-grid:has(>div>.form-check){display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px!important;margin:0!important}
+#settingsModal .setting-modal .mobi-grid:has(>div>.form-check)>div{width:100%!important;max-width:none!important;min-width:0;padding:0!important;margin:0!important}
+#settingsModal .form-check:has(.setting-widget){display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:0!important;padding:0!important;margin:0!important}
+#settingsModal .form-check>input.hidden{display:none!important}
+#settingsModal .setting-widget{width:100%!important;max-width:none!important;box-sizing:border-box;margin:0 0 10px!important;cursor:pointer}
+#settingsModal .form-check:has(.setting-widget)>p{margin:0!important;font-size:13px;line-height:20px}
+#settingsModal #profileSidebar{margin:24px 0!important}
+#settingsModal #profileSidebar>.flex{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:16px;padding:14px 16px;border:1px solid var(--dx-border-color,#e5e7eb);border-radius:8px}
+#settingsModal #profileSidebar .form-label{margin:0!important;font-size:13px}
+#settingsModal .modal-footer{display:flex!important;align-items:center!important;justify-content:flex-end!important;flex-wrap:wrap;gap:10px!important;padding:16px 24px!important;border-top:1px solid var(--dx-border-color,#e5e7eb);flex-shrink:0}
+#settingsModal .modal-footer>.btn{display:inline-flex!important;align-items:center;justify-content:center;gap:6px;margin:0!important}
+@media(max-width:600px){#settingsModal .setting-modal .mobi-grid:has(>div>.form-check){grid-template-columns:repeat(2,minmax(0,1fr));gap:16px!important}#settingsModal .setting-modal{padding:16px!important}}
+
+#settingsModal .setting-modal>div>.mobi-grid:has(#defaultLayout){display:grid!important;grid-template-columns:repeat(6,minmax(110px,1fr))!important;gap:16px!important;overflow-x:auto;padding-bottom:8px!important}
+#settingsModal .setting-modal .mobi-grid:has(#defaultLayout)>div{width:100%!important;min-width:110px!important;max-width:none!important}
+#settingsModal .setting-modal .mobi-grid:has(#defaultLayout) .form-check{width:100%!important;max-width:none!important;align-items:stretch!important}
+#settingsModal .setting-modal .mobi-grid:has(#defaultLayout) .setting-widget{display:block!important;width:100%!important;max-width:none!important;min-width:0!important;margin-left:0!important;margin-right:0!important}
+#settingsModal .setting-modal .mobi-grid:has(#defaultLayout) .form-check>label:not(.setting-widget),#settingsModal .setting-modal .mobi-grid:has(#defaultLayout) .form-check>p{white-space:nowrap!important;width:100%!important;text-align:center!important;font-size:12px!important}
+
+#settingsModal .setting-modal .mobi-grid:has(#defaultContent),#settingsModal .setting-modal .mobi-grid:has(#defaultSidebar){display:flex!important;flex-wrap:nowrap!important;gap:16px!important;overflow-x:auto;margin:0!important;padding-bottom:8px!important}
+#settingsModal .setting-modal .mobi-grid:has(#defaultContent)>div,#settingsModal .setting-modal .mobi-grid:has(#defaultSidebar)>div{width:140px!important;min-width:140px!important;max-width:140px!important;flex:0 0 140px!important;padding:0!important;margin:0!important}
+#settingsModal .setting-modal .mobi-grid:has(:is(#defaultContent,#defaultSidebar)) .form-check{width:100%!important;align-items:stretch!important}
+#settingsModal .setting-modal .mobi-grid:has(:is(#defaultContent,#defaultSidebar)) .setting-widget{display:block!important;width:100%!important;max-width:none!important;margin-left:0!important;margin-right:0!important}
+#settingsModal .setting-modal .mobi-grid:has(:is(#defaultContent,#defaultSidebar)) .form-check>label:not(.setting-widget),#settingsModal .setting-modal .mobi-grid:has(:is(#defaultContent,#defaultSidebar)) .form-check>p{white-space:nowrap!important;width:100%!important;font-size:12px!important}
+
+#settingsModal .setting-modal .mobi-grid:has(#lightMode){display:flex!important;flex-wrap:nowrap!important;justify-content:flex-start!important;gap:16px!important;overflow-x:auto;margin:0!important;padding-bottom:8px!important}
+#settingsModal .setting-modal .mobi-grid:has(#lightMode)>div{width:140px!important;min-width:140px!important;max-width:140px!important;flex:0 0 140px!important;padding:0!important;margin:0!important}
+#settingsModal .setting-modal .form-check:has(.setting-widget){align-items:stretch!important;text-align:left!important}
+#settingsModal .setting-modal .form-check:has(.setting-widget)>.setting-widget{display:block!important;width:100%!important;max-width:none!important;margin-left:0!important;margin-right:0!important}
+#settingsModal .setting-modal .mobi-grid .form-check:has(.setting-widget)>label:not(.setting-widget),#settingsModal .setting-modal .mobi-grid .form-check:has(.setting-widget)>p{width:100%!important;text-align:left!important;white-space:nowrap!important;padding-left:0!important;margin-left:0!important;font-size:12px!important}

@@ -1,0 +1,14 @@
+/* The content wrapper already accounts for sidebar width. Do not offset the footer again. */
+html body :is(#mobi-page-footer,[data-mobi-footer]).main-footer{position:relative!important;left:0!important;right:auto!important;bottom:auto!important;width:100%!important;max-width:100%!important;margin:24px 0 0!important;padding:16px 24px!important;height:auto!important;min-height:56px;box-sizing:border-box;clear:both}
+html body :is(#mobi-page-footer,[data-mobi-footer]).main-footer>.w-full{width:100%;min-width:0}
+html body :is(#mobi-page-footer,[data-mobi-footer]).main-footer>.w-full>.mobi-grid{margin-left:0!important;margin-right:0!important;width:100%;align-items:center}
+html body :is(#mobi-page-footer,[data-mobi-footer]).main-footer .mobi-grid>[class*="mobi-col"]{padding-left:0!important;padding-right:0!important}
+@media(max-width:575px){html body :is(#mobi-page-footer,[data-mobi-footer]).main-footer{margin-top:20px!important;padding:14px 16px!important}}
+
+/* Align footer content with the page content edges on every screen. */
+html body :is(#mobi-page-footer,[data-mobi-footer]).main-footer{padding-left:0!important;padding-right:0!important}
+html body :is(#mobi-page-footer,[data-mobi-footer]).main-footer>.w-full>.mobi-grid{display:flex!important;align-items:center!important;justify-content:space-between!important;flex-wrap:wrap!important;gap:12px!important;padding:0!important;margin:0!important}
+html body :is(#mobi-page-footer,[data-mobi-footer]).main-footer .mobi-grid>[class*="mobi-col"]{display:block!important;width:auto!important;max-width:100%!important;flex:0 1 auto!important;margin:0!important;padding:0!important}
+html body :is(#mobi-page-footer,[data-mobi-footer]).main-footer .mobi-grid>[class*="mobi-col"]:first-child{text-align:left!important}
+html body :is(#mobi-page-footer,[data-mobi-footer]).main-footer .mobi-grid>[class*="mobi-col"]:last-child{text-align:right!important;margin-left:auto!important}
+html body :is(#mobi-page-footer,[data-mobi-footer]).main-footer ul{display:flex!important;justify-content:flex-start!important;align-items:center!important;flex-wrap:wrap;gap:16px!important;list-style:none;padding:0!important;margin:0!important}

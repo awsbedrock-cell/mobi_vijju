@@ -1,0 +1,14 @@
+/* Shared title/breadcrumb layout for all MOBI pages. */
+.page-wrapper .page-heading:has(.breadcrumb){display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:space-between!important;flex-wrap:nowrap!important;gap:16px!important;min-height:32px;padding:0!important;margin:0 0 16px!important;width:100%;box-sizing:border-box}
+.page-wrapper .page-heading:has(.breadcrumb)>h1,.page-wrapper .page-heading:has(.breadcrumb)>h2,.page-wrapper .page-heading:has(.breadcrumb)>h3,.page-wrapper .page-heading:has(.breadcrumb)>h4,.page-wrapper .page-heading:has(.breadcrumb)>h5,.page-wrapper .page-heading:has(.breadcrumb)>h6{margin:0!important;font-size:15px!important;font-weight:600!important;line-height:1.4!important;flex:0 1 auto;text-align:left}
+.page-wrapper .page-heading .breadcrumb{display:flex!important;align-items:center;justify-content:flex-end!important;flex-wrap:wrap;gap:0;flex-shrink:1!important;margin:0 0 0 auto!important;padding:0!important;font-size:13px!important;line-height:1.5;list-style:none;text-align:right}
+.page-wrapper .page-heading .breadcrumb .breadcrumb-item{font-size:13px!important;line-height:1.5;white-space:normal}
+.page-wrapper>.container-fluid:has(>.page-heading .breadcrumb){padding-top:20px!important;padding-left:24px!important;padding-right:24px!important}
+@media(max-width:575px){.page-wrapper .page-heading:has(.breadcrumb){align-items:flex-start!important;gap:12px!important;min-height:30px;margin-bottom:14px!important}.page-wrapper .page-heading .breadcrumb{max-width:65%;font-size:12px!important}.page-wrapper .page-heading .breadcrumb .breadcrumb-item{font-size:12px!important}.page-wrapper>.container-fluid:has(>.page-heading .breadcrumb){padding-top:16px!important;padding-left:16px!important;padding-right:16px!important}}
+
+/* Consistent breadcrumb-to-content gap. */
+.page-wrapper .page-heading:has(.breadcrumb){margin-bottom:20px!important}
+.page-wrapper .page-heading:has(.breadcrumb)+*{margin-top:0!important}
+.page-wrapper .page-heading:has(.breadcrumb)+.mobi-grid{--bs-gutter-y:0;--dx-gutter-y:0;row-gap:20px!important;margin-top:0!important}
+.page-wrapper .page-heading:has(.breadcrumb)+.mobi-grid>[class*="mobi-col-"]{margin-top:0!important}
+@media(max-width:575px){.page-wrapper .page-heading:has(.breadcrumb){margin-bottom:20px!important}}

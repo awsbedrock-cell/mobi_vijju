@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth group" data-layout="two-column" data-content-width="fluid" data-bs-theme="light" data-sidebar-colors="light" data-sidebar="large" data-nav-type="default" dir="ltr" data-colors="default" data-profile-sidebar>
+<head>
+  <script>(function(){var e=document.documentElement;['data-layout','data-nav-type','data-bs-theme','data-sidebar','data-sidebar-colors','data-content-width','data-topbar-colors','data-colors'].forEach(function(k){var v=localStorage.getItem(k)||sessionStorage.getItem(k);if(v){e.setAttribute(k,v);sessionStorage.setItem(k,v);}});new MutationObserver(function(ms){ms.forEach(function(m){if(m.attributeName&&m.attributeName.indexOf('data-')===0){var v=e.getAttribute(m.attributeName);if(v!==null){localStorage.setItem(m.attributeName,v);sessionStorage.setItem(m.attributeName,v);}}});}).observe(e,{attributes:true});})();</script><style>html[data-bs-theme="dark"],html[data-bs-theme="dark"] body{background-color:#0f172a!important;color-scheme:dark}</style>
+
+    <!-- Basic Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Sign In | MOBI - Tailwind CSS Admin Dashboard</title>
+    
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="MOBI | Tailwind CSS Admin Dashboard">
+    <meta name="description" content="Get the best admin dashboard template with Tailwind CSS v4, multiple layouts, RTL/LTR support, dark/light mode, responsive design, and Sass support. Lightweight, easy to customize, and perfect for your next project.">
+    <meta name="keywords" content="tailwind dashboard, admin template, responsive dashboard, analytics dashboard, e-commerce dashboard, admin dashboard template, bootstrap 5, responsive design, RTL LTR support, dark light mode, sass supported, lightweight, easy to customize, bootstrap">
+    <meta name="author" content="SRBThemes">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="#!">
+    <meta property="og:title" content="MOBI | Tailwind CSS Admin Dashboard">
+    <meta property="og:description" content="Get the best admin dashboard template with Tailwind CSS v4, multiple layouts, RTL/LTR support, dark/light mode, responsive design, and Sass support. Lightweight, easy to customize, and perfect for your next project.">
+    <meta property="og:image" content="#!">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="#!">
+    <meta property="twitter:title" content="MOBI | Tailwind CSS Admin Dashboard">
+    <meta property="twitter:description" content="Get the best admin dashboard template with Tailwind CSS v4, multiple layouts, RTL/LTR support, dark/light mode, responsive design, and Sass support. Lightweight, easy to customize, and perfect for your next project.">
+    <meta property="twitter:image" content="#!">
+    
+    <!-- favicon -->
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg?v=2">
+    <link rel="alternate icon" href="./assets/favicon-B-3ALmIB.ico?v=2">
+    <link rel="shortcut icon" href="./assets/favicon-B-3ALmIB.ico?v=2">
+
+    <!-- Layout JS -->
+
+    <!-- Tailwind CSS v4 -->
+
+    
+    <!-- Icons CSS -->
+
+    <!-- App CSS -->
+
+    
+    <!-- Admin Bundle JS -->
+
+  <script src="./assets/page-scripts.js" data-entries="./assets/admin.bundle-CBXoUBAg.js ./assets/signin-basic.init-BlYrgV5s.js"></script>
+  
+  
+  <link rel="stylesheet" href="./assets/tailwind.css">
+
+</head>
+
+<body >
+<div class="auth-wrapper">
+    <div class="container min-h-screen py-10 flex items-center">
+        <div class="w-full">
+            <div class="mobi-grid flex flex-wrap login-layout items-center relative">
+                <div class="mobi-col-lg-7 min-w-0 w-full min-[992px]:w-[58.333333333333336%] min-[992px]:flex-none mobi-col-xl-6 min-[1200px]:w-[50%] min-[1200px]:flex-none">
+                    <div class="mobi-grid flex flex-wrap justify-center min-[992px]:justify-start">
+                        <div class="mobi-col-md-9 min-w-0 w-full min-[768px]:w-[75%] min-[768px]:flex-none mobi-col-lg-11 min-[992px]:w-[91.66666666666666%] min-[992px]:flex-none mobi-col-xxl-8 min-[1400px]:w-[66.66666666666666%] min-[1400px]:flex-none">
+                            <div class="mb-10">
+                                <a href="index.html" class="logos">
+                                    <img src="./assets/main-logo-CWEU2RA-.png" loading="lazy" alt="Logo White" class="h-7 mx-auto block">
+                                </a>
+                            </div>
+                            <div class="card">
+                                <div class="min-[768px]:p-8 card-body">
+                                    <h5 class="mb-3 font-bold text-gradient uppercase text-center">Welcome to MOBI, Lucas!</h5>
+                                    <p class="mb-7 text-center text-[var(--dx-secondary-color)]">Sign in to access your POS dashboard</p>
+                                    <form>
+                                        <div class="alert alert-success alert-dismissible hidden" role="alert">
+                                            <span>You've successfully signed in!</span>
+                                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                                        </div>
+                                        <div class="alert alert-danger alert-dismissible hidden" role="alert">
+                                            <span>Invalid email or password</span>
+                                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                                        </div>
+                                        <div class="mobi-grid flex flex-wrap [--dx-gutter-x:1.25rem] [--dx-gutter-y:1.25rem] mt-3">
+                                            <div class="mobi-col-12 min-w-0 w-[100%] flex-none mt-0">
+                                                <label for="emailInput" class="form-label">Email Or Username</label>
+                                                <input type="text" id="emailInput" placeholder="Enter your email or username" class="form-control" required>
+                                            </div>
+                                            <div class="mobi-col-12 min-w-0 w-[100%] flex-none">
+                                                <label for="passwordInput" class="form-label">Password</label>
+                                                <div class="relative">
+                                                    <input type="password" id="passwordInput" class="form-control pe-8" placeholder="Enter your password" required>
+                                                    <div class="absolute top-1/2 end-0 me-3 -translate-y-1/2 text-[var(--dx-secondary-color)] cursor-pointer" id="passwordShowIcon">
+                                                        <i data-lucide="eye-off" class="size-5"></i>
+                                                        <i data-lucide="eye" class="size-5 hidden"></i>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="mobi-col-12 min-w-0 w-[100%] flex-none flex justify-between items-center">
+                                                <div class="form-check check-primary">
+                                                    <input type="checkbox" id="rememberMe" class="form-check-input">
+                                                    <label for="rememberMe" class="form-check-label">Remember me</label>
+                                                </div>
+                                                <a href="auth-forgot-password-basic.html" class="text-[13px]">Forgot Password?</a>
+                                            </div>
+                                            <div class="mobi-col-12 min-w-0 w-[100%] flex-none">
+                                                <button type="submit" class="btn btn-primary w-full">Sign In</button>
+                                            </div>
+                                            <div class="mobi-col-12 min-w-0 w-[100%] flex-none">
+                                                <p class="text-center">Don't have an account? <a href="auth-signup-basic.html" class="link link-primary">Sign Up</a></p>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                            <div class="card mb-0">
+                                <div class="card-body p-7">
+                                    <div class="flex mb-1 justify-between items-center">
+                                        <h6 class="mb-0">Admin</h6>
+                                        <p class="text-[13px]">System & settings access</p>
+                                    </div>
+                                    <div class="flex flex-wrap items-center gap-2 mb-4">
+                                        <div class="mobi-grid flex flex-wrap [--dx-gutter-x:0rem] [--dx-gutter-y:0rem] border rounded grow">
+                                            <div class="mobi-col-md-8 min-w-0 w-full min-[768px]:w-[66.66666666666666%] min-[768px]:flex-none border-b border-bottom-md-0 border-e">
+                                                <p class="px-3 py-2">admin@example.com</p>
+                                            </div>
+                                            <div class="mobi-col-md-4 min-w-0 w-full min-[768px]:w-[33.33333333333333%] min-[768px]:flex-none">
+                                                <p class="px-3 py-2">admin@123</p>
+                                            </div>
+                                        </div>
+                                        <button type="button" class="btn btn-sub-primary shrink-0">Login</button>
+                                    </div>
+                                    <div class="flex mb-1 justify-between items-center">
+                                        <h6 class="mb-0">Users</h6>
+                                        <p class="text-[13px]">Sales & billing access</p>
+                                    </div>
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        <div class="mobi-grid flex flex-wrap [--dx-gutter-x:0rem] [--dx-gutter-y:0rem] border rounded grow">
+                                            <div class="mobi-col-md-8 min-w-0 w-full min-[768px]:w-[66.66666666666666%] min-[768px]:flex-none border-b border-bottom-md-0 border-e">
+                                                <p class="px-3 py-2">user@example.com</p>
+                                            </div>
+                                            <div class="mobi-col-md-4 min-w-0 w-full min-[768px]:w-[33.33333333333333%] min-[768px]:flex-none">
+                                                <p class="px-3 py-2">user@123</p>
+                                            </div>
+                                        </div>
+                                        <button type="button" class="btn btn-sub-primary shrink-0">Login</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mobi-col-5 min-w-0 w-[41.66666666666667%] flex-none mobi-col-xl-6 w-full min-[1200px]:w-[50%] min-[1200px]:flex-none hidden min-[992px]:block">
+                    <div class="text-white min-[1200px]:px-12">
+                        <h2 class="font-medium mb-5">Powerful POS Admin Dashboard</h2>
+                        <p class="text-[17px] opacity-75 max-w-xl mb-12">
+                            Manage sales, inventory, billing, and reports from one smart dashboard.
+                            MOBI helps you run your business faster, smarter.
+                        </p>
+                        <div class="flex items-center gap-2">
+                            <button type="button" class="btn btn-icon size-9 rounded-[var(--dx-border-radius-sm)] btn-primary bg-white text-[var(--dx-primary)] text-[16px] border-0" aria-label="Action button"><i class="ri-facebook-fill"></i></button>
+                            <button type="button" class="btn btn-icon size-9 rounded-[var(--dx-border-radius-sm)] btn-primary bg-white text-[var(--dx-primary)] text-[16px] border-0" aria-label="Action button"><i class="ri-linkedin-fill"></i></button>
+                            <button type="button" class="btn btn-icon size-9 rounded-[var(--dx-border-radius-sm)] btn-primary bg-white text-[var(--dx-primary)] text-[16px] border-0" aria-label="Action button"><i class="ri-instagram-fill"></i></button>
+                            <button type="button" class="btn btn-icon size-9 rounded-[var(--dx-border-radius-sm)] btn-primary bg-white text-[var(--dx-primary)] text-[16px] border-0" aria-label="Action button"><i class="ri-twitter-fill"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="absolute bottom-0 end-0 p-8 text-white text-[16px]">&copy;
+                <script>document.write(new Date().getFullYear())</script> MOBI. All rights reserved
+            </p>
+            <div class="auth-bg fixed top-0 bottom-0 end-0 hidden min-[992px]:block"></div>
+        </div>
+    </div>
+</div>
+
+<!-- load your vendor scripts for all pages  -->
+
+
+</body>
+
+</html>

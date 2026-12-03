@@ -1,0 +1,6 @@
+
+.dropdown-menu:has(a[data-lang]){min-width:210px!important;max-width:calc(100vw - 24px);padding:6px!important}
+.dropdown-menu:has(a[data-lang]) .dropdown-menu-topbar{padding:0!important;margin:0!important;max-height:360px;overflow-y:auto}
+.dropdown-menu:has(a[data-lang]) ul{list-style:none;padding:0!important;margin:0!important}
+.dropdown-menu a.dropdown-item[data-lang]{display:flex!important;flex-direction:row!important;align-items:center!important;gap:10px!important;padding:10px 12px!important;min-height:40px;font-size:13px;line-height:20px;white-space:nowrap}
+.dropdown-menu a.dropdown-item[data-lang]>img{display:block!important;width:20px!important;height:20px!important;flex:0 0 20px;object-fit:cover;margin:0!important}

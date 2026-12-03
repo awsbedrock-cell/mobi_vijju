@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>(function(){var e=document.documentElement;['data-layout','data-nav-type','data-bs-theme','data-sidebar','data-sidebar-colors','data-content-width','data-topbar-colors','data-colors'].forEach(function(k){var v=localStorage.getItem(k)||sessionStorage.getItem(k);if(v){e.setAttribute(k,v);sessionStorage.setItem(k,v);}});new MutationObserver(function(ms){ms.forEach(function(m){if(m.attributeName&&m.attributeName.indexOf('data-')===0){var v=e.getAttribute(m.attributeName);if(v!==null){localStorage.setItem(m.attributeName,v);sessionStorage.setItem(m.attributeName,v);}}});}).observe(e,{attributes:true});})();</script><style>html[data-bs-theme="dark"],html[data-bs-theme="dark"] body{background-color:#0f172a!important;color-scheme:dark}</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff | MOBI Tailwind</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg?v=2">
+    <link rel="alternate icon" href="./assets/favicon-B-3ALmIB.ico?v=2">
+    <link rel="shortcut icon" href="./assets/favicon-B-3ALmIB.ico?v=2">
+  <link rel="stylesheet" href="./assets/icons.css">
+  <link rel="stylesheet" href="./assets/tailwind.css">
+  <script>
+    if (localStorage.getItem('MOBI_theme') === 'dark') document.documentElement.classList.add('dark');
+  </script>
+
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100">
+  <div id="sidebar-backdrop" class="fixed inset-0 z-30 hidden bg-slate-900/50 backdrop-blur-xs lg:hidden"></div>
+
+  <!-- Two-Column Sidebar -->
+  <aside id="app-sidebar" class="fixed inset-y-0 left-0 z-40 flex -translate-x-full transition-transform duration-200 lg:translate-x-0">
+    <!-- Left Icon Rail -->
+    <div class="flex w-16 flex-col items-center justify-between border-r border-slate-200 bg-white py-3 dark:border-slate-800 dark:bg-slate-900">
+      <div class="flex flex-col items-center gap-2">
+        <a href="index.html" class="mb-3 flex h-10 w-10 items-center justify-center rounded-xl">
+          <img loading="lazy" decoding="async" src="./assets/logo-sm-dark-JvuhiCGp.png" alt="G" class="h-7 w-7 object-contain">
+        </a>
+        <button type="button" data-rail-tab="dashboards" title="Dashboards" class="flex h-10 w-10 items-center justify-center rounded-xl text-slate-500 transition hover:bg-slate-100 dark:hover:bg-slate-800">
+          <i class="ri-home-4-line text-xl"></i>
+        </button>
+        <button type="button" data-rail-tab="apps" title="Apps & Web Apps" class="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50 text-[var(--dx-primary)] shadow-xs transition dark:bg-blue-950/50">
+          <i class="ri-apps-2-line text-xl"></i>
+        </button>
+        <button type="button" data-rail-tab="reports" title="Reports & POS" class="flex h-10 w-10 items-center justify-center rounded-xl text-slate-500 transition hover:bg-slate-100 dark:hover:bg-slate-800">
+          <i class="ri-pie-chart-line text-xl"></i>
+        </button>
+        <button type="button" data-rail-tab="system" title="Auth & Settings" class="flex h-10 w-10 items-center justify-center rounded-xl text-slate-500 transition hover:bg-slate-100 dark:hover:bg-slate-800">
+          <i class="ri-shield-user-line text-xl"></i>
+        </button>
+      </div>
+
+      <div class="flex flex-col items-center gap-2">
+        <button type="button" data-toggle-theme title="Dark / Light Mode" class="flex h-9 w-9 items-center justify-center rounded-xl text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <i data-theme-icon="moon" class="ri-moon-line text-lg"></i>
+          <i data-theme-icon="sun" class="ri-sun-line hidden text-lg text-amber-400"></i>
+        </button>
+        <a href="settings.html" title="Profile & Settings" class="flex h-9 w-9 items-center justify-center rounded-xl text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <i class="ri-user-line text-lg"></i>
+        </a>
+        <a href="login.html" title="Sign Out" class="flex h-9 w-9 items-center justify-center rounded-xl text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <i class="ri-logout-box-r-line text-lg"></i>
+        </a>
+        <img loading="lazy" decoding="async" src="./assets/images/avatar/user-1.png" alt="Admin" class="mt-1 h-9 w-9 rounded-xl object-cover ring-2 ring-primary/20">
+      </div>
+    </div>
+
+    <!-- Second Column Menu Panel -->
+    <div id="sidebar-panel" class="flex w-60 flex-col border-r border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+      <div class="flex h-16 items-center justify-between border-b border-slate-200 px-4 dark:border-slate-800">
+        <a href="index.html" class="flex items-center">
+          <img loading="lazy" decoding="async" src="./assets/main-logo-CWEU2RA-.png" alt="MOBI" class="h-6 dark:hidden">
+          <img loading="lazy" decoding="async" src="./assets/logo-white-B_ImY8Qx.png" alt="MOBI" class="hidden h-6 dark:block">
+        </a>
+        <button type="button" data-sidebar-close class="rounded-lg p-1 text-slate-400 hover:bg-slate-100 lg:hidden dark:hover:bg-slate-800" aria-label="Action button">
+          <i class="ri-close-line text-lg"></i>
+        </button>
+      </div>
+
+      <div class="flex-1 overflow-y-auto px-3 py-4">
+        <!-- Section: Dashboards -->
+        <div data-rail-section="dashboards" class="hidden space-y-1">
+          <p class="px-3 pb-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">Dashboards</p>
+          <a data-nav-link href="index.html" class="flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800">
+            <i class="ri-dashboard-3-line"></i> Main Dashboard
+          </a>
+          <a data-nav-link href="pos.html" class="flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800">
+            <i class="ri-shopping-bag-3-line"></i> POS Terminal
+          </a>
+          <a data-nav-link href="reports.html" class="flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800">
+            <i class="ri-bar-chart-2-line"></i> Live Reports
+          </a>
+        </div>
+
+        <!-- Section: Apps & Web Apps (Default) -->
+        <div data-rail-section="apps" class="space-y-1">
+          <p class="px-3 pb-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">Apps</p>
+      <div>
+        <button type="button" data-acc-btn class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm text-slate-700 transition hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+          <span class="flex items-center gap-2.5"><i class="ri-chat-3-line text-base text-slate-500 dark:text-slate-400"></i>Chat</span>
+          <i data-acc-chevron class="ri-arrow-down-s-line text-slate-400 transition-transform duration-150"></i>
+        </button>
+        <div data-acc-menu class="mt-0.5 hidden space-y-0.5 pl-8">
+          <a data-nav-link href="chat.html" class="block rounded-lg px-3 py-1.5 text-xs text-slate-600 transition hover:bg-slate-100 hover:text-primary dark:text-slate-300 dark:hover:bg-slate-800">Default Chat</a>
+          <a data-nav-link href="chat.html" class="block rounded-lg px-3 py-1.5 text-xs text-slate-600 transition hover:bg-slate-100 hover:text-primary dark:text-slate-300 dark:hover:bg-slate-800">Team Group</a>
+        </div>
+      </div>
+      <div>
+        <button type="button" data-acc-btn class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm text-slate-700 transition hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+          <span class="flex items-center gap-2.5"><i class="ri-calendar-line text-base text-slate-500 dark:text-slate-400"></i>Calendar</span>
+          <i data-acc-chevron class="ri-arrow-down-s-line text-slate-400 transition-transform duration-150"></i>
+        </button>
+        <div data-acc-menu class="mt-0.5 hidden space-y-0.5 pl-8">
+          <a data-nav-link href="calendar.html" class="block rounded-lg px-3 py-1.5 text-xs text-slate-600 transition hover:bg-slate-100 hover:text-primary dark:text-slate-300 dark:hover:bg-slate-800">Monthly Schedule</a>
+        </div>
+      </div>
+      <div>
+        <button type="button" data-acc-btn class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm text-slate-700 transition hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+          <span class="flex items-center gap-2.5"><i class="ri-mail-line text-base text-slate-500 dark:text-slate-400"></i>Email</span>
+          <i data-acc-chevron class="ri-arrow-down-s-line text-slate-400 transition-transform duration-150"></i>
+        </button>
+        <div data-acc-menu class="mt-0.5 hidden space-y-0.5 pl-8">
+          <a data-nav-link href="email.html" class="block rounded-lg px-3 py-1.5 text-xs text-slate-600 transition hover:bg-slate-100 hover:text-primary dark:text-slate-300 dark:hover:bg-slate-800">Mailbox Inbox</a>
+        </div>
+      </div>
+          <div class="my-3 border-t border-slate-200 dark:border-slate-800"></div>
+          <p class="px-3 pb-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">Web Apps</p>
+      <div>
+        <button type="button" data-acc-btn class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm text-slate-700 transition hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+          <span class="flex items-center gap-2.5"><i class="ri-shopping-bag-3-line text-base text-slate-500 dark:text-slate-400"></i>Products</span>
+          <i data-acc-chevron class="ri-arrow-down-s-line text-slate-400 transition-transform duration-150"></i>
+        </button>
+        <div data-acc-menu class="mt-0.5 hidden space-y-0.5 pl-8">
+          <a data-nav-link href="products.html" class="block rounded-lg px-3 py-1.5 text-xs text-slate-600 transition hover:bg-slate-100 hover:text-primary dark:text-slate-300 dark:hover:bg-slate-800">Product List</a>
+          <a data-nav-link href="pos.html" class="block rounded-lg px-3 py-1.5 text-xs text-slate-600 transition hover:bg-slate-100 hover:text-primary dark:text-slate-300 dark:hover:bg-slate-800">POS Terminal</a>
+        </div>
+      </div>
+      <div>
+        <button type="button" data-acc-btn class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm text-slate-700 transition hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+          <span class="flex items-center gap-2.5"><i class="ri-archive-drawer-line text-base text-slate-500 dark:text-slate-400"></i>Inventory</span>
+          <i data-acc-chevron class="ri-arrow-down-s-line text-slate-400 transition-transform duration-150"></i>
+        </button>
+        <div data-acc-menu class="mt-0.5 hidden space-y-0.5 pl-8">
+          <a data-nav-link href="inventory.html" class="block rounded-lg px-3 py-1.5 text-xs text-slate-600 transition hover:bg-slate-100 hover:text-primary dark:text-slate-300 dark:hover:bg-slate-800">Stock & Alerts</a>
+        </div>
+      </div>
+      <div>
+        <button type="button" data-acc-btn class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm text-slate-700 transition hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+          <span class="flex items-center gap-2.5"><i class="ri-receipt-line text-base text-slate-500 dark:text-slate-400"></i>Orders</span>
+          <i data-acc-chevron class="ri-arrow-down-s-line text-slate-400 transition-transform duration-150"></i>
+        </button>
+        <div data-acc-menu class="mt-0.5 hidden space-y-0.5 pl-8">
+          <a data-nav-link href="orders.html" class="block rounded-lg px-3 py-1.5 text-xs text-slate-600 transition hover:bg-slate-100 hover:text-primary dark:text-slate-300 dark:hover:bg-slate-800">All Orders</a>
+        </div>
+      </div>
+      <div>
+        <button type="button" data-acc-btn class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm text-slate-700 transition hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+          <span class="flex items-center gap-2.5"><i class="ri-truck-line text-base text-slate-500 dark:text-slate-400"></i>Purchase</span>
+          <i data-acc-chevron class="ri-arrow-down-s-line text-slate-400 transition-transform duration-150"></i>
+        </button>
+        <div data-acc-menu class="mt-0.5 hidden space-y-0.5 pl-8">
+          <a data-nav-link href="purchase.html" class="block rounded-lg px-3 py-1.5 text-xs text-slate-600 transition hover:bg-slate-100 hover:text-primary dark:text-slate-300 dark:hover:bg-slate-800">Purchase Orders</a>
+        </div>
+      </div>
+      <div>
+        <button type="button" data-acc-btn class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm text-slate-700 transition hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+          <span class="flex items-center gap-2.5"><i class="ri-group-line text-base text-slate-500 dark:text-slate-400"></i>Customers</span>
+          <i data-acc-chevron class="ri-arrow-down-s-line text-slate-400 transition-transform duration-150"></i>
+        </button>
+        <div data-acc-menu class="mt-0.5 hidden space-y-0.5 pl-8">
+          <a data-nav-link href="customers.html" class="block rounded-lg px-3 py-1.5 text-xs text-slate-600 transition hover:bg-slate-100 hover:text-primary dark:text-slate-300 dark:hover:bg-slate-800">Customer List</a>
+        </div>
+      </div>
+      <div>
+        <button type="button" data-acc-btn class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm text-slate-700 transition hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+          <span class="flex items-center gap-2.5"><i class="ri-store-3-line text-base text-slate-500 dark:text-slate-400"></i>Suppliers</span>
+          <i data-acc-chevron class="ri-arrow-down-s-line text-slate-400 transition-transform duration-150"></i>
+        </button>
+        <div data-acc-menu class="mt-0.5 hidden space-y-0.5 pl-8">
+          <a data-nav-link href="suppliers.html" class="block rounded-lg px-3 py-1.5 text-xs text-slate-600 transition hover:bg-slate-100 hover:text-primary dark:text-slate-300 dark:hover:bg-slate-800">Supplier Directory</a>
+        </div>
+      </div>
+      <div>
+        <button type="button" data-acc-btn class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm text-slate-700 transition hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+          <span class="flex items-center gap-2.5"><i class="ri-bank-line text-base text-slate-500 dark:text-slate-400"></i>Accounts</span>
+          <i data-acc-chevron class="ri-arrow-down-s-line text-slate-400 transition-transform duration-150"></i>
+        </button>
+        <div data-acc-menu class="mt-0.5 hidden space-y-0.5 pl-8">
+          <a data-nav-link href="accounts.html" class="block rounded-lg px-3 py-1.5 text-xs text-slate-600 transition hover:bg-slate-100 hover:text-primary dark:text-slate-300 dark:hover:bg-slate-800">Income & Expenses</a>
+        </div>
+      </div>
+      <div>
+        <button type="button" data-acc-btn class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm text-slate-700 transition hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+          <span class="flex items-center gap-2.5"><i class="ri-user-settings-line text-base text-slate-500 dark:text-slate-400"></i>Staff</span>
+          <i data-acc-chevron class="ri-arrow-down-s-line text-slate-400 transition-transform duration-150"></i>
+        </button>
+        <div data-acc-menu class="mt-0.5 hidden space-y-0.5 pl-8">
+          <a data-nav-link href="staff.html" class="block rounded-lg px-3 py-1.5 text-xs text-slate-600 transition hover:bg-slate-100 hover:text-primary dark:text-slate-300 dark:hover:bg-slate-800">Staff & Roles</a>
+        </div>
+      </div>
+      <div>
+        <button type="button" data-acc-btn class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm text-slate-700 transition hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+          <span class="flex items-center gap-2.5"><i class="ri-building-2-line text-base text-slate-500 dark:text-slate-400"></i>Multi Store</span>
+          <i data-acc-chevron class="ri-arrow-down-s-line text-slate-400 transition-transform duration-150"></i>
+        </button>
+        <div data-acc-menu class="mt-0.5 hidden space-y-0.5 pl-8">
+          <a data-nav-link href="multi-store.html" class="block rounded-lg px-3 py-1.5 text-xs text-slate-600 transition hover:bg-slate-100 hover:text-primary dark:text-slate-300 dark:hover:bg-slate-800">Branch List</a>
+        </div>
+      </div>
+      <div>
+        <button type="button" data-acc-btn class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm text-slate-700 transition hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+          <span class="flex items-center gap-2.5"><i class="ri-bar-chart-2-line text-base text-slate-500 dark:text-slate-400"></i>Reports</span>
+          <i data-acc-chevron class="ri-arrow-down-s-line text-slate-400 transition-transform duration-150"></i>
+        </button>
+        <div data-acc-menu class="mt-0.5 hidden space-y-0.5 pl-8">
+          <a data-nav-link href="reports.html" class="block rounded-lg px-3 py-1.5 text-xs text-slate-600 transition hover:bg-slate-100 hover:text-primary dark:text-slate-300 dark:hover:bg-slate-800">Sales & Finance</a>
+        </div>
+      </div>
+      <div>
+        <button type="button" data-acc-btn class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm text-slate-700 transition hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+          <span class="flex items-center gap-2.5"><i class="ri-settings-3-line text-base text-slate-500 dark:text-slate-400"></i>Settings</span>
+          <i data-acc-chevron class="ri-arrow-down-s-line text-slate-400 transition-transform duration-150"></i>
+        </button>
+        <div data-acc-menu class="mt-0.5 hidden space-y-0.5 pl-8">
+          <a data-nav-link href="settings.html" class="block rounded-lg px-3 py-1.5 text-xs text-slate-600 transition hover:bg-slate-100 hover:text-primary dark:text-slate-300 dark:hover:bg-slate-800">Store Settings</a>
+        </div>
+      </div>
+        </div>
+
+        <!-- Section: Reports -->
+        <div data-rail-section="reports" class="hidden space-y-1">
+          <p class="px-3 pb-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">Analytics</p>
+          <a data-nav-link href="reports.html" class="flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800">
+            <i class="ri-line-chart-line"></i> Sales &amp; Finance
+          </a>
+          <a data-nav-link href="accounts.html" class="flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800">
+            <i class="ri-bank-line"></i> Accounts Ledger
+          </a>
+          <a data-nav-link href="orders.html" class="flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800">
+            <i class="ri-receipt-line"></i> Orders History
+          </a>
+        </div>
+
+        <!-- Section: System -->
+        <div data-rail-section="system" class="hidden space-y-1">
+          <p class="px-3 pb-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">System &amp; Auth</p>
+          <a data-nav-link href="settings.html" class="flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800">
+            <i class="ri-settings-3-line"></i> Store Settings
+          </a>
+          <a data-nav-link href="multi-store.html" class="flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800">
+            <i class="ri-building-2-line"></i> Multi Store
+          </a>
+          <a data-nav-link href="staff.html" class="flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800">
+            <i class="ri-user-settings-line"></i> Staff &amp; Roles
+          </a>
+          <a data-nav-link href="login.html" class="flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800">
+            <i class="ri-login-box-line"></i> Sign In
+          </a>
+        </div>
+      </div>
+
+      <!-- Bottom Promo Card -->
+      <div class="p-3">
+        <div class="relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-br from-slate-50 via-blue-50/60 to-slate-100 p-4 text-center dark:border-slate-700 dark:from-slate-800 dark:to-slate-900">
+          <div class="mx-auto mb-2 flex h-11 w-11 items-center justify-center rounded-xl bg-white text-[var(--dx-primary)] shadow-xs dark:bg-slate-800">
+            <i class="ri-store-2-line text-2xl"></i>
+          </div>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Live sales insights</p>
+          <p class="mt-0.5 text-sm font-bold text-slate-900 dark:text-white">Boost today&apos;s sales</p>
+          <a href="reports.html" class="mt-3 block w-full rounded-lg bg-[rgba(var(--dx-primary-rgb),var(--dx-bg-opacity,1))] py-2 text-xs font-semibold text-white transition hover:bg-primary-hover">View Sales</a>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content Area -->
+  <div id="app-main" class="flex min-h-screen flex-col transition-all duration-200 lg:pl-76">
+    <header class="sticky top-0 z-20 flex h-16 items-center justify-between border-b border-slate-200 bg-white/95 px-4 backdrop-blur-sm sm:px-6 dark:border-slate-800 dark:bg-slate-900/95">
+      <div class="flex items-center gap-3">
+        <button type="button" data-sidebar-toggle class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 text-slate-600 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800" aria-label="Toggle sidebar">
+          <i class="ri-layout-left-line text-lg"></i>
+        </button>
+        <a href="pos.html" class="hidden items-center gap-1.5 rounded-lg bg-[rgba(var(--dx-primary-rgb),var(--dx-bg-opacity,1))] px-3.5 py-2 text-xs font-semibold text-white shadow-xs transition hover:bg-primary-hover sm:inline-flex">
+          <i class="ri-shopping-bag-3-line text-sm"></i>
+          <span>POS</span>
+        </a>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <div class="relative" data-dropdown>
+          <button type="button" data-dropdown-trigger class="inline-flex h-9 items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 text-sm font-medium text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700">
+            <i data-branch-icon class="ri-store-2-line text-base text-[var(--dx-primary)]"></i>
+            <span data-branch-label class="hidden sm:inline">Main Branch</span>
+            <i class="ri-arrow-down-s-line text-slate-400"></i>
+          </button>
+          <div data-dropdown-menu class="absolute right-0 mt-2 hidden w-48 rounded-xl border border-slate-200 bg-white p-1.5 shadow-lg dark:border-slate-700 dark:bg-slate-800">
+            <button type="button" data-branch-option="Main Branch" class="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-left text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-700"><i class="ri-store-2-line text-[var(--dx-primary)]"></i> Main Branch</button>
+            <button type="button" data-branch-option="Branch 2" class="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-left text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-700"><i class="ri-store-3-line text-[var(--dx-primary)]"></i> Branch 2</button>
+            <button type="button" data-branch-option="Head Office" class="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-left text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-700"><i class="ri-home-4-line text-[var(--dx-primary)]"></i> Head Office</button>
+          </div>
+        </div>
+
+        <button type="button" data-toggle-theme class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 text-slate-600 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800" aria-label="Toggle theme">
+          <i data-theme-icon="moon" class="ri-moon-line text-lg"></i>
+          <i data-theme-icon="sun" class="ri-sun-line hidden text-lg text-amber-400"></i>
+        </button>
+
+        <button type="button" data-toggle-fullscreen class="hidden h-9 w-9 items-center justify-center rounded-lg border border-slate-200 text-slate-600 hover:bg-slate-100 sm:inline-flex dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800" aria-label="Toggle fullscreen">
+          <i class="ri-fullscreen-line text-lg"></i>
+        </button>
+
+        <div class="relative" data-dropdown>
+          <button type="button" data-dropdown-trigger class="flex items-center gap-2 rounded-lg p-1 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="Action button">
+            <img loading="lazy" decoding="async" src="./assets/images/avatar/user-1.png" alt="Admin" class="h-8 w-8 rounded-full object-cover ring-2 ring-primary/20">
+          </button>
+          <div data-dropdown-menu class="absolute right-0 mt-2 hidden w-48 rounded-xl border border-slate-200 bg-white p-1.5 shadow-lg dark:border-slate-700 dark:bg-slate-800">
+            <a href="settings.html" class="flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-700"><i class="ri-settings-3-line text-slate-400"></i> Settings</a>
+            <a href="orders.html" class="flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-700"><i class="ri-receipt-line text-slate-400"></i> Orders</a>
+            <div class="my-1 border-t border-slate-200 dark:border-slate-700"></div>
+            <a href="login.html" class="flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-red-600 hover:bg-red-50 dark:text-red-400 dark:hover:bg-red-950/40"><i class="ri-logout-box-r-line"></i> Sign Out</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 p-4 sm:p-6">
+      
+<div class="mb-6 flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
+  <div><h1 class="text-xl font-bold text-slate-900 dark:text-white">Staff & Roles</h1><p class="text-sm text-slate-500 dark:text-slate-400">Cashiers, managers, and shift schedules</p></div>
+  
+</div>
+<div class="rounded-xl border border-slate-200 bg-white shadow-2xs dark:border-slate-800 dark:bg-slate-900">
+  <div class="overflow-x-auto">
+    <table class="w-full text-left text-sm">
+      <thead class="bg-slate-50 text-xs uppercase text-slate-500 dark:bg-slate-800/60 dark:text-slate-400"><tr><th class="px-5 py-3">Name</th><th class="px-5 py-3">Role</th><th class="px-5 py-3">Branch</th><th class="px-5 py-3">Status</th></tr></thead>
+      <tbody class="divide-y divide-slate-200 dark:divide-slate-800"><tr class="hover:bg-slate-50 dark:hover:bg-slate-800/40"><td class="px-5 py-3.5">Aarav Sharma</td><td class="px-5 py-3.5">Head Cashier</td><td class="px-5 py-3.5">Main Branch</td><td class="px-5 py-3.5"><span class="text-emerald-600 font-medium">On Shift</span></td></tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/40"><td class="px-5 py-3.5">Priya Patel</td><td class="px-5 py-3.5">Inventory Lead</td><td class="px-5 py-3.5">Branch 2</td><td class="px-5 py-3.5"><span class="text-emerald-600 font-medium">On Shift</span></td></tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/40"><td class="px-5 py-3.5">Rohan Mehta</td><td class="px-5 py-3.5">Store Manager</td><td class="px-5 py-3.5">Head Office</td><td class="px-5 py-3.5"><span class="text-slate-500">Off Duty</span></td></tr></tbody>
+    </table>
+  </div>
+</div>
+    </main>
+
+    <footer class="border-t border-slate-200 bg-white px-6 py-3.5 text-xs text-slate-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
+      <div class="flex flex-col items-center justify-between gap-2 sm:flex-row">
+        <span>MOBI • Pure Tailwind CSS (No Bootstrap)</span>
+        <span>Active Branch: <strong data-branch-label class="text-slate-700 dark:text-slate-200">Main Branch</strong></span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./assets/app.js" defer></script>
+  
+</body>
+</html>
