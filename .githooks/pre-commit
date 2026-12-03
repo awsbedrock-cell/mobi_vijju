@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# static-site-creation gate — installed into the site repo's hooks.
+# FAIL = commit blocked. Missing gate files = FAIL (no silent pass).
+ROOT="$(git rev-parse --show-toplevel)"
+cd "$ROOT/mobi" || exit 1
+if [ -f validate.sh ]; then
+  bash ./validate.sh || { echo "GATE FAIL — fix before commit (see output above)"; exit 1; }
+elif command -v powershell >/dev/null 2>&1 && [ -f validate.ps1 ]; then
+  powershell -NoProfile -ExecutionPolicy Bypass -File ./validate.ps1 || { echo "GATE FAIL — fix before commit"; exit 1; }
+else
+  echo "GATE FAIL — validate.sh/validate.ps1 missing from mobi/"
+  exit 1
+fi
+exit 0

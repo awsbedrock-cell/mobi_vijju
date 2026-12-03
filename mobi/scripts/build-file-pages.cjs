@@ -9,6 +9,7 @@ async function build() {
   await Promise.all([
     ['datatables.js', 'datatables.js'],
     ['highlight-code.js', 'highlight-code.init-BnNdgSNA.js'],
+    ['data/category.ts', 'category-data.js'],
   ].map(([source, output]) => esbuild.build({
     entryPoints: [path.join(root, 'src', source)],
     outfile: path.join(root, 'assets', output),
