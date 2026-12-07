@@ -1,6 +1,7 @@
 import { validateRecord, type EntitySpec } from '../lib/validation';
 
-export type CategoryStatus = 'Active' | 'Inactive';
+export const categoryStatuses = ['Active', 'Inactive'] as const;
+export type CategoryStatus = (typeof categoryStatuses)[number];
 
 export interface Category {
   id: number;
@@ -15,12 +16,22 @@ export const categorySpec = {
   category: { label: 'Category Name', required: true, type: 'string' },
   code: { label: 'Code', required: true, type: 'string' },
   products: { label: 'Products Count', type: 'number', min: 0 },
-  status: { label: 'Status', required: true, enum: ['Active', 'Inactive'] },
+  status: { label: 'Status', required: true, enum: categoryStatuses },
   created: { label: 'Created', required: true, type: 'date' },
 } satisfies EntitySpec;
 
 export function validateCategory(category: Category): string[] {
   return Object.values(validateRecord({ ...category }, categorySpec));
+}
+
+export function isCategory(value: unknown): value is Category {
+  if (typeof value !== 'object' || value === null) return false;
+  const row = value as Record<string, unknown>;
+  return typeof row.id === 'number' && Number.isSafeInteger(row.id) &&
+    typeof row.category === 'string' && typeof row.code === 'string' &&
+    typeof row.products === 'number' && typeof row.created === 'string' &&
+    categoryStatuses.some(status => status === row.status) &&
+    Object.keys(validateRecord(row, categorySpec)).length === 0;
 }
 
 export const categories: readonly Category[] = [

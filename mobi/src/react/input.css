@@ -1,0 +1,8 @@
+@import "tailwindcss" source(none);
+@import "../tokens.css";
+
+@source "../../categories-react.html";
+@source "../components";
+@source "../pages";
+@source "../App.tsx";
+@source "./";

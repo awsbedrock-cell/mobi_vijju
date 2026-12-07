@@ -5,6 +5,10 @@
 
 /* The admin template uses .collapse for expandable Bootstrap panels. */
 @source not inline("collapse");
+@source not "./components";
+@source not "./pages";
+@source not "./react";
+@source not "./App.tsx";
 
 @custom-variant dark (&:where(.dark, .dark *));
 

@@ -10,3 +10,9 @@ export function onDocumentReady(callback) {
 export function selectAll(selector) {
   return document.querySelectorAll(selector);
 }
+
+export function appRoot() {
+  const root = document.getElementById('root');
+  if (!root) throw new Error('Missing React root');
+  return root;
+}

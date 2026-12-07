@@ -3,6 +3,29 @@
   --color-primary-hover: #0b5ed7;
 }
 
+@theme inline {
+  --color-mobi-surface: var(--mobi-surface);
+  --color-mobi-muted: var(--mobi-muted);
+  --color-mobi-border: var(--mobi-border);
+  --color-mobi-text: var(--mobi-text);
+}
+
+:root {
+  --mobi-surface: #ffffff;
+  --mobi-muted: #f1f5f9;
+  --mobi-border: #cbd5e1;
+  --mobi-text: #1e293b;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --mobi-surface: #0f172a;
+    --mobi-muted: #1e293b;
+    --mobi-border: #475569;
+    --mobi-text: #f1f5f9;
+  }
+}
+
 @theme { --breakpoint-sm:576px; --breakpoint-md:768px; --breakpoint-lg:992px; --breakpoint-xl:1200px; --breakpoint-2xl:1400px; }
 
 /* Customizer: Accent Color Presets (Default remains #0d6efd / #0b5ed7) */

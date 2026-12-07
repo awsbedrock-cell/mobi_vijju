@@ -13,11 +13,20 @@ npm run build
 npm start
 ```
 
-Open `http://127.0.0.1:8000/`. The build regenerates Tailwind CSS and the script bundle used when opening pages directly from the filesystem.
+Open `http://127.0.0.1:8000/`. The build regenerates Tailwind CSS and the browser bundles. Run `npm run typecheck` from `mobi/` to check the TypeScript sources.
 
 ## Pages
 
 Each `mobi/*.html` file maps to the same path on the local server. The main areas include the dashboard, POS, inventory, products, orders, purchase, customers, CRM, suppliers, staff, reports, and settings. The source directory also contains authentication pages, contact pages, and UI examples.
+
+The React catalog preview uses the original mock records from the legacy screens. Categories stores edits in the current browser. Other catalog edits last until you leave the screen.
+
+| Screen | Preview route |
+| --- | --- |
+| Categories | `/categories-react.html#/categories` |
+| Units | `/categories-react.html#/units` |
+| Variants | `/categories-react.html#/variants` |
+| Warranties | `/categories-react.html#/warranties` |
 
 ## Build dependencies
 
@@ -29,6 +38,10 @@ Each `mobi/*.html` file maps to the same path on the local server. The main area
 | `datatables.net-rowgroup` | 2.1.1 | Row grouping |
 | `jquery` | 4.1.0 | Existing DataTables integration |
 | `highlight.js` | 11.12.0 | Syntax highlighting in UI examples |
+| `react`, `react-dom` | 19.2.0 | React components and browser rendering |
+| `react-router` | 7.18.7 | Static-friendly hash routing |
+| `typescript` | 5.9.3 | Type checking |
+| `@types/react`, `@types/react-dom` | 19.2.2 | React type declarations |
 
 ## Static-site-creation gate
 

@@ -1,3 +1,5 @@
 node_modules/
 .npm-cache/
 .skill-audit/
+mobi/assets/react-app.js
+mobi/assets/react-app.css
