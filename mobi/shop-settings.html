@@ -1811,13 +1811,13 @@ html.theme-switching, html.theme-switching *, html.theme-switching *::before, ht
                     <div class="mb-3"><label class="form-label">Thermal Receipt Format</label>
                         <select class="form-select"><option selected>80mm Thermal GST Bill (POS)</option><option>58mm Compact Receipt</option><option>A4 Tax Invoice</option></select>
                     </div>
-                    <button class="btn btn-primary" onclick="alert('Shop & GST Settings saved!')">Save Business Profile</button>
+                    <button type="button" class="btn btn-primary" id="shopProfileSave">Save Business Profile</button>
                 </div>
             </div>
         </div>
         <div class="mobi-col-lg-6 min-w-0 w-full min-[992px]:w-[50%] min-[992px]:flex-none">
             <div class="card">
-                <div class="card-header flex justify-between items-center"><h6 class="card-title mb-0">WhatsApp AI Sales Agent Guardrails</h6><span class="badge bg-[var(--dx-success-bg-subtle)] text-[var(--dx-success)]">Connected</span></div>
+                <div class="card-header flex justify-between items-center"><h6 class="card-title mb-0">WhatsApp AI Sales Agent Guardrails</h6><span class="badge bg-[var(--dx-success-bg-subtle)] text-[var(--dx-success)]" id="waProviderBadge">Connected</span></div>
                 <div class="card-body">
                     <label for="aiAutoStock" class="mobi-setting-row flex! w-full! cursor-pointer items-center! justify-between! gap-4 rounded-lg border border-[var(--dx-border-color)] bg-[var(--dx-body-bg)] p-4! mb-3">
                         <span class="min-w-0 flex-1! text-[14px] leading-relaxed text-[var(--dx-body-color)]">Read live stock &amp; IMEI availability before quoting</span>
@@ -1835,7 +1835,7 @@ html.theme-switching, html.theme-switching *, html.theme-switching *::before, ht
                         <span aria-hidden="true" class="relative inline-block h-6 w-11 ms-auto! shrink-0! rounded-full bg-slate-300 transition-colors peer-checked:bg-primary peer-focus-visible:ring-2 peer-focus-visible:ring-primary peer-focus-visible:ring-offset-2 after:absolute after:left-1 after:top-1 after:h-4 after:w-4 after:rounded-full after:bg-white after:shadow-sm after:transition-transform peer-checked:after:translate-x-5"></span>
                     </label>
                     <div class="mb-3"><label class="mb-2 block text-[13px] font-medium" for="aiHandoffThreshold">Human Handoff Threshold (Max Auto-Discount %)</label><input id="aiHandoffThreshold" type="number" class="form-control w-full" min="0" max="100" step="1" value="5"></div>
-                    <button class="btn btn-success" onclick="alert('WhatsApp AI Agent rules updated!')">Update AI Rules</button>
+                    <button type="button" class="btn btn-success" id="aiRulesSave">Update AI Rules</button>
                 </div>
             </div>
         </div>

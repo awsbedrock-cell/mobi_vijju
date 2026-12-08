@@ -1767,13 +1767,13 @@ html.theme-switching, html.theme-switching *, html.theme-switching *::before, ht
     <div class="card">
         <div class="card-header flex justify-between items-center">
             <h6 class="card-title mb-0">Customer Udhaar Credit Ledger</h6>
-            <span class="badge bg-[var(--dx-danger-bg-subtle)] text-[var(--dx-danger)]">Total Receivable: ₹2,02,900</span>
+            <span class="badge bg-[var(--dx-danger-bg-subtle)] text-[var(--dx-danger)]">Total Receivable: <span id="udh-total">₹2,02,900</span></span>
         </div>
         <div class="card-body p-0">
             <div class="table-responsive">
                 <table class="table align-middle mb-0">
                     <thead><tr><th class="ps-4">Customer</th><th>Phone</th><th>Due Since</th><th>Outstanding</th><th>Action</th></tr></thead>
-                    <tbody>
+                    <tbody id="udh-body">
                         <tr><td class="ps-4 font-medium">Amit Sharma</td><td>+91 98110 92831</td><td>12 Days</td><td class="font-semibold text-[var(--dx-danger)]">₹24,500</td><td><button class="btn btn-sm btn-success" onclick="alert('WhatsApp UPI Payment Link sent to +91 98110 92831!')"><i class="ri-whatsapp-line me-1"></i> Send UPI Link</button></td></tr>
                         <tr><td class="ps-4 font-medium">Karan Malhotra</td><td>+91 98201 44120</td><td>22 Days</td><td class="font-semibold text-[var(--dx-danger)]">₹48,400</td><td><button class="btn btn-sm btn-success" onclick="alert('WhatsApp UPI Payment Link sent to +91 98201 44120!')"><i class="ri-whatsapp-line me-1"></i> Send UPI Link</button></td></tr>
                         <tr><td class="ps-4 font-medium">Meera Enterprises (B2B)</td><td>+91 99100 55890</td><td>5 Days</td><td class="font-semibold text-[var(--dx-warning)]">₹1,30,000</td><td><button class="btn btn-sm btn-success" onclick="alert('WhatsApp UPI Payment Link sent to +91 99100 55890!')"><i class="ri-whatsapp-line me-1"></i> Send UPI Link</button></td></tr>

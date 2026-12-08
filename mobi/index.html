@@ -2217,7 +2217,7 @@ html.theme-switching, html.theme-switching *, html.theme-switching *::before, ht
                                 <h6 class="mb-0 font-medium">Gross Profit</h6>
                                 <span class="badge bg-[rgba(var(--dx-light-rgb),var(--dx-bg-opacity,1))] text-[var(--dx-secondary-color)] border text-[12px]">Last Year -5%</span>
                             </div>
-                            <h4 class="text-[22px]">₹48.6L</h4>
+                            <h4 class="text-[22px]" id="grossProfitVal">₹48.6L</h4>
                             <div id="grossProfit"></div>
                         </div>
                     </div>
@@ -2451,7 +2451,7 @@ html.theme-switching, html.theme-switching *, html.theme-switching *::before, ht
                     </div>
                 </div>
                 <div class="card-body">
-                    <div class="px-4 mx-n4" data-simplebar style="max-height: 330px;">
+                    <div class="px-4 mx-n4" data-simplebar id="recentTx" style="max-height: 330px;">
                         <div class="pb-3 border-b border-dashed">
                             <div class="flex flex-wrap gap-3 justify-between items-center">
                                 <div class="flex flex-wrap gap-3 justify-between items-center">
@@ -2584,7 +2584,7 @@ html.theme-switching, html.theme-switching *, html.theme-switching *::before, ht
                 </div>
                 <div class="card-body">
                     <div class="mb-3">
-                        <h3 class="mb-0 text-[20px]">345<span class="text-[15px] font-normal text-[var(--dx-secondary-color)] ms-2">Total Categories</span></h3>
+                        <h3 class="mb-0 text-[20px]"><span id="topCatCount">345</span><span class="text-[15px] font-normal text-[var(--dx-secondary-color)] ms-2">Total Categories</span></h3>
                     </div>
                     <div class="mobi-grid flex flex-wrap [--dx-gutter-x:0.5rem] [--dx-gutter-y:0.5rem] mb-7">
                         <div class="mobi-col-5 min-w-0 w-[41.66666666666667%] flex-none mobi-col-md-6 w-full min-[768px]:w-[50%] min-[768px]:flex-none">

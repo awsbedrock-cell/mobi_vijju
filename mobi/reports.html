@@ -1799,10 +1799,10 @@ html.theme-switching, html.theme-switching *, html.theme-switching *::before, ht
     </div>
     
     <div class="mobi-grid flex flex-wrap [--dx-gutter-x:1rem] [--dx-gutter-y:1rem] mb-4 mobi-grid-row">
-        <div class="mobi-col-xl-3 min-w-0 w-full min-[1200px]:w-[25%] min-[1200px]:flex-none mobi-col-md-6 min-[768px]:w-[50%] min-[768px]:flex-none"><div class="card"><div class="card-body"><p class="text-[var(--dx-secondary-color)] mb-1">Monthly Net Revenue</p><h4 class="mb-0">₹18,42,500</h4><span class="text-[var(--dx-success)] text-[13px]">+14.2% vs Last Month</span></div></div></div>
-        <div class="mobi-col-xl-3 min-w-0 w-full min-[1200px]:w-[25%] min-[1200px]:flex-none mobi-col-md-6 min-[768px]:w-[50%] min-[768px]:flex-none"><div class="card"><div class="card-body"><p class="text-[var(--dx-secondary-color)] mb-1">Gross Profit (14.8%)</p><h4 class="mb-0">₹2,72,690</h4><span class="text-[var(--dx-success)] text-[13px]">After Exchange &amp; Discounts</span></div></div></div>
-        <div class="mobi-col-xl-3 min-w-0 w-full min-[1200px]:w-[25%] min-[1200px]:flex-none mobi-col-md-6 min-[768px]:w-[50%] min-[768px]:flex-none"><div class="card"><div class="card-body"><p class="text-[var(--dx-secondary-color)] mb-1">GST Output Liability</p><h4 class="mb-0">₹3,31,650</h4><span class="text-[var(--dx-secondary-color)] text-[13px]">CGST 9% + SGST 9%</span></div></div></div>
-        <div class="mobi-col-xl-3 min-w-0 w-full min-[1200px]:w-[25%] min-[1200px]:flex-none mobi-col-md-6 min-[768px]:w-[50%] min-[768px]:flex-none"><div class="card"><div class="card-body"><p class="text-[var(--dx-secondary-color)] mb-1">Udhaar Overdue (&gt;15d)</p><h4 class="mb-0 text-[var(--dx-danger)]">₹1,18,400</h4><span class="text-[var(--dx-secondary-color)] text-[13px]">9 Customers Pending</span></div></div></div>
+        <div class="mobi-col-xl-3 min-w-0 w-full min-[1200px]:w-[25%] min-[1200px]:flex-none mobi-col-md-6 min-[768px]:w-[50%] min-[768px]:flex-none"><div class="card"><div class="card-body"><p class="text-[var(--dx-secondary-color)] mb-1">Monthly Net Revenue</p><h4 class="mb-0" id="rpt-revenue">₹18,42,500</h4><span class="text-[var(--dx-success)] text-[13px]">+14.2% vs Last Month</span></div></div></div>
+        <div class="mobi-col-xl-3 min-w-0 w-full min-[1200px]:w-[25%] min-[1200px]:flex-none mobi-col-md-6 min-[768px]:w-[50%] min-[768px]:flex-none"><div class="card"><div class="card-body"><p class="text-[var(--dx-secondary-color)] mb-1">Gross Profit (14.8%)</p><h4 class="mb-0" id="rpt-profit">₹2,72,690</h4><span class="text-[var(--dx-success)] text-[13px]">After Exchange &amp; Discounts</span></div></div></div>
+        <div class="mobi-col-xl-3 min-w-0 w-full min-[1200px]:w-[25%] min-[1200px]:flex-none mobi-col-md-6 min-[768px]:w-[50%] min-[768px]:flex-none"><div class="card"><div class="card-body"><p class="text-[var(--dx-secondary-color)] mb-1">GST Output Liability</p><h4 class="mb-0" id="rpt-gst">₹3,31,650</h4><span class="text-[var(--dx-secondary-color)] text-[13px]">CGST 9% + SGST 9%</span></div></div></div>
+        <div class="mobi-col-xl-3 min-w-0 w-full min-[1200px]:w-[25%] min-[1200px]:flex-none mobi-col-md-6 min-[768px]:w-[50%] min-[768px]:flex-none"><div class="card"><div class="card-body"><p class="text-[var(--dx-secondary-color)] mb-1">Udhaar Overdue (&gt;15d)</p><h4 class="mb-0 text-[var(--dx-danger)]" id="rpt-udhaar">₹1,18,400</h4><span class="text-[var(--dx-secondary-color)] text-[13px]">9 Customers Pending</span></div></div></div>
     </div>
     <div class="mobi-grid flex flex-wrap [--dx-gutter-x:1rem] [--dx-gutter-y:1rem] mobi-grid-row">
         <div class="mobi-col-lg-8 min-w-0 w-full min-[992px]:w-[66.66666666666666%] min-[992px]:flex-none">
@@ -1818,7 +1818,7 @@ html.theme-switching, html.theme-switching *, html.theme-switching *::before, ht
                     <div class="table-responsive">
                         <table class="table align-middle mb-0">
                             <thead><tr><th class="ps-4">HSN Code</th><th>Category</th><th>Qty</th><th>Taxable Value</th><th>CGST (9%)</th><th>SGST (9%)</th></tr></thead>
-                            <tbody>
+                            <tbody id="rpt-gstr-body">
                                 <tr><td class="ps-4"><code>85171300</code></td><td>Smartphones</td><td>29</td><td>₹13,85,000</td><td>₹1,24,650</td><td>₹1,24,650</td></tr>
                                 <tr><td class="ps-4"><code>85183000</code></td><td>TWS Earbuds &amp; Audio</td><td>64</td><td>₹2,94,500</td><td>₹26,505</td><td>₹26,505</td></tr>
                                 <tr><td class="ps-4"><code>85044090</code></td><td>Fast Chargers &amp; Powerbanks</td><td>112</td><td>₹1,63,000</td><td>₹14,670</td><td>₹14,670</td></tr>
@@ -1832,9 +1832,9 @@ html.theme-switching, html.theme-switching *, html.theme-switching *::before, ht
             <div class="card">
                 <div class="card-header"><h6 class="card-title mb-0">Udhaar Receivables Ageing</h6></div>
                 <div class="card-body">
-                    <div class="flex justify-between py-2 border-b"><span>0 – 15 Days (Current)</span><span class="font-semibold">₹84,500</span></div>
-                    <div class="flex justify-between py-2 border-b"><span>16 – 30 Days (Due)</span><span class="font-semibold text-[var(--dx-warning)]">₹72,400</span></div>
-                    <div class="flex justify-between py-2 border-b"><span>30+ Days (Overdue)</span><span class="font-semibold text-[var(--dx-danger)]">₹46,000</span></div>
+                    <div class="flex justify-between py-2 border-b"><span>0 – 15 Days (Current)</span><span class="font-semibold" id="rpt-age0">₹84,500</span></div>
+                    <div class="flex justify-between py-2 border-b"><span>16 – 30 Days (Due)</span><span class="font-semibold text-[var(--dx-warning)]" id="rpt-age1">₹72,400</span></div>
+                    <div class="flex justify-between py-2 border-b"><span>30+ Days (Overdue)</span><span class="font-semibold text-[var(--dx-danger)]" id="rpt-age2">₹46,000</span></div>
                     <div class="mt-3"><a href="udhaar.html" class="btn btn-outline-primary w-full btn-sm">Open Udhaar Ledger &amp; Send Reminders</a></div>
                 </div>
             </div>
